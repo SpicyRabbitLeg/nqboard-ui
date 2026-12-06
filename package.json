@@ -5,6 +5,11 @@
 	"author": "nqboard",
 	"license": "Apache-2.0",
 	"type": "module",
+	"overrides": {
+		"vite-plugin-top-level-await": {
+			"@swc/core": "1.15.47"
+		}
+	},
 	"scripts": {
 		"dev": "vite --force",
 		"build": "cross-env NODE_OPTIONS=--max-old-space-size=4096 vite build",
